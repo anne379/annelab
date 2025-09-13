@@ -1,0 +1,86 @@
+body {
+  background-size: cover;
+
+  background-color: black;
+  color: white;
+}
+
+#container {
+  display: flex;
+  align-items: center;
+  height: auto;
+  width: 90%;
+  background-color: rgba(13, 13, 7, 0.831);
+}
+
+p {
+  color: white;
+}
+
+#nav-bar {
+  align-items: center;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica",
+    "Arial", sans-serif;
+  font-size: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 90px;
+  gap: 30px;
+}
+
+#text {
+  text-align: center;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica",
+    "Arial", sans-serif;
+  width: 100%;
+  margin: auto;
+}
+h1 {
+  font-size: 32px;
+  line-height: 1.125;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 19px;
+  line-height: 1.21053;
+  font-weight: 400;
+}
+
+h3 {
+  font-size: 14px;
+  line-height: 1.28577;
+  font-weight: 400;
+}
+
+.learn {
+  color: white;
+  background-color: rgb(28, 88, 227);
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+}
+
+.order {
+  color: rgb(28, 88, 227);
+  background-color: black;
+  padding: 8px 16px;
+  border-color: rgb(28, 88, 227);
+  border-radius: 20px;
+}
+
+.order:hover {
+  background-color: rgb(28, 88, 227);
+  color: white;
+}
+button {
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  white-space: nowrap;
+}
+img {
+  max-width: 90%;
+  height: auto;
+  margin-top: 5px;
+}

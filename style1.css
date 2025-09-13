@@ -1,0 +1,29 @@
+.cv {
+  max-width: 900px;
+  margin: auto;
+}
+
+.header {
+  text-align: center;
+}
+
+.underline {
+  border-bottom: 1px solid;
+}
+
+.section {
+  display: flex;
+  justify-content: space-between;
+}
+
+.first {
+  width: 100%;
+}
+
+span {
+  font-weight: bold;
+}
+
+.loc {
+  float: right;
+}
